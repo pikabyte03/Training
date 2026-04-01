@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "3vjAPZYAzNs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HP123744\\Desktop\\Training\\SmartTaskManager.WebApi\\SmartTaskManager.WebApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HP123744\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\HP123744\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

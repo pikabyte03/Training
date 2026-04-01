@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SmartTaskManager.ConsoleApp/1.0.0": {
+        "dependencies": {
+          "SmartTaskManager.Core": "1.0.0"
+        },
+        "runtime": {
+          "SmartTaskManager.ConsoleApp.dll": {}
+        }
+      },
+      "SmartTaskManager.Core/1.0.0": {
+        "runtime": {
+          "SmartTaskManager.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SmartTaskManager.ConsoleApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SmartTaskManager.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
